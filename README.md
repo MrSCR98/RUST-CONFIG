@@ -123,7 +123,7 @@ Estos se colocan en las opciones de lanzamiento de Steam (Clic derecho sobre Rus
 
 - **Base**
 ```cmd
-RUST-FceIG-V4T
+RUST-1pkzq-z8k1u-hww
 ```
 
 graphicssettings.shadowcascades "1" :(
